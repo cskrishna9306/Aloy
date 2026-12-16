@@ -1,0 +1,2682 @@
+[
+  {
+    "id": "router-001",
+    "prompt": "Alexa, open Aloy",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 1471.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "summarizer",
+        "latency_ms": 734.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "summarizer",
+        "latency_ms": 637.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "summarizer",
+        "latency_ms": 713.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 712.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-002",
+    "prompt": "What's on my plate today?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 362.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "summarizer",
+        "latency_ms": 499.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "summarizer",
+        "latency_ms": 326.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "summarizer",
+        "latency_ms": 657.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 645.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-003",
+    "prompt": "Catch me up on my TODOs.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 352.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "summarizer",
+        "latency_ms": 662.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "summarizer",
+        "latency_ms": 646.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "summarizer",
+        "latency_ms": 486.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 317.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-004",
+    "prompt": "Give me a quick rundown of what I still need to finish this week.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 401.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "summarizer",
+        "latency_ms": 556.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "summarizer",
+        "latency_ms": 539.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "summarizer",
+        "latency_ms": 509.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 354.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-005",
+    "prompt": "Remind me what's left on my list.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 402.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "summarizer",
+        "latency_ms": 617.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "summarizer",
+        "latency_ms": 567.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "summarizer",
+        "latency_ms": 354.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 586.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-006",
+    "prompt": "Did I already add the dentist appointment to my list?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 313.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "summarizer",
+        "latency_ms": 359.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "summarizer",
+        "latency_ms": 555.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "summarizer",
+        "latency_ms": 359.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 569.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-007",
+    "prompt": "What should I focus on first this morning?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 76.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "summarizer",
+        "latency_ms": 335.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "summarizer",
+        "latency_ms": 543.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "summarizer",
+        "latency_ms": 333.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 390.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-008",
+    "prompt": "How many tasks do I have left for the side project?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 356.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "summarizer",
+        "latency_ms": 541.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "summarizer",
+        "latency_ms": 620.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "summarizer",
+        "latency_ms": 525.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 364.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-009",
+    "prompt": "",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 362.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "summarizer",
+        "latency_ms": 315.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "summarizer",
+        "latency_ms": 528.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "summarizer",
+        "latency_ms": 496.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 340.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-010",
+    "prompt": "Hmm, not sure.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 363.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "summarizer",
+        "latency_ms": 551.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "summarizer",
+        "latency_ms": 560.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "summarizer",
+        "latency_ms": 654.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 563.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-011",
+    "prompt": "Add buy groceries to my list.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 94.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "logger",
+        "latency_ms": 506.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "logger",
+        "latency_ms": 525.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "logger",
+        "latency_ms": 569.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 373.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-012",
+    "prompt": "Remind me to call mom on Sunday.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 355.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "logger",
+        "latency_ms": 398.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "logger",
+        "latency_ms": 342.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "logger",
+        "latency_ms": 543.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 564.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-013",
+    "prompt": "Log a todo to renew my passport before March.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 407.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "logger",
+        "latency_ms": 1528.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "logger",
+        "latency_ms": 296.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "logger",
+        "latency_ms": 463.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 572.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-014",
+    "prompt": "Don't let me forget to send the invoice to the client.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 81.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "logger",
+        "latency_ms": 559.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "logger",
+        "latency_ms": 659.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "logger",
+        "latency_ms": 342.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 633.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-015",
+    "prompt": "I need to fix the flaky login test, put that down.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 68.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "logger",
+        "latency_ms": 565.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "logger",
+        "latency_ms": 354.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "logger",
+        "latency_ms": 485.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 529.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-016",
+    "prompt": "New task: book flights for the Japan trip.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 78.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "logger",
+        "latency_ms": 1261.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "logger",
+        "latency_ms": 561.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "logger",
+        "latency_ms": 526.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 537.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-017",
+    "prompt": "Can you note that I should review Priya's pull request tomorrow?",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 106.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "logger",
+        "latency_ms": 591.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "logger",
+        "latency_ms": 528.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "logger",
+        "latency_ms": 436.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 503.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-018",
+    "prompt": "Put 'read chapter 4 of the systems design book' on my reading list.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 399.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "logger",
+        "latency_ms": 340.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "logger",
+        "latency_ms": 511.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "logger",
+        "latency_ms": 571.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 489.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-019",
+    "prompt": "Remind me to ask you what's on my plate tomorrow morning.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 414.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "logger",
+        "latency_ms": 589.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "logger",
+        "latency_ms": 583.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "logger",
+        "latency_ms": 576.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 616.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-020",
+    "prompt": "Add a todo to clean the garage, then tell me what else I have going on.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 1,
+        "result": "error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/alpha/decisions",
+        "latency_ms": 383.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 2,
+        "result": "logger",
+        "latency_ms": 299.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 3,
+        "result": "logger",
+        "latency_ms": 631.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 4,
+        "result": "logger",
+        "latency_ms": 549.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 743.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-021",
+    "prompt": "Remind me.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 480.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-022",
+    "prompt": "What do I have?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 493.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-023",
+    "prompt": "Anything I'm forgetting?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 431.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-024",
+    "prompt": "Is there anything urgent?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 304.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-025",
+    "prompt": "What's next?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 530.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-026",
+    "prompt": "Read me my list.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 317.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-027",
+    "prompt": "What did I add yesterday?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 537.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-028",
+    "prompt": "Am I behind on anything?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 619.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-029",
+    "prompt": "Do I still need to renew my passport?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 570.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-030",
+    "prompt": "Is 'call mom' still on my list?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 386.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-031",
+    "prompt": "What's left on the Guild list?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 504.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-032",
+    "prompt": "Tell me about my expedition goals.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 535.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-033",
+    "prompt": "Which of my tasks has been sitting there the longest?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 511.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-034",
+    "prompt": "Morning, Aloy.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 564.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-035",
+    "prompt": "Hey.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 557.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-036",
+    "prompt": "Help.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 544.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-037",
+    "prompt": "What can you do?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 338.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-038",
+    "prompt": "Uh, the thing about the groceries.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 570.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-039",
+    "prompt": "List.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 389.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-040",
+    "prompt": "Todo.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 607.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-041",
+    "prompt": "My todos.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 336.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-042",
+    "prompt": "Groceries.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 481.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-043",
+    "prompt": "Remind me what I said I'd do for the side project.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 712.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-044",
+    "prompt": "Remind me of everything due this week.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 317.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-045",
+    "prompt": "Don't let me forget anything today, what's on deck?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 553.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-046",
+    "prompt": "Before I add anything, what's already on my list?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 540.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-047",
+    "prompt": "I'm planning my week, walk me through my campaign items.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 325.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-048",
+    "prompt": "Should I add more to my list or do I have enough?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 596.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-049",
+    "prompt": "How's my progress on the Japan trip prep?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 414.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-050",
+    "prompt": "Did I finish booking the flights?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 550.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-051",
+    "prompt": "What was that thing I wanted to read?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 475.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-052",
+    "prompt": "Is there a todo about the garage?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 547.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-053",
+    "prompt": "Note to self: what's on my plate?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 528.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-054",
+    "prompt": "Log me in.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 565.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-055",
+    "prompt": "Can you check my list?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 327.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-056",
+    "prompt": "What would you add to my list if you were me?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 689.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-057",
+    "prompt": "Tell me my top three priorities.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 518.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-058",
+    "prompt": "What do I need to buy?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 442.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-059",
+    "prompt": "Recap.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 573.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-060",
+    "prompt": "Run through everything I logged this week.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 533.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-061",
+    "prompt": "I should really get the car's oil changed this week.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 310.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-062",
+    "prompt": "Gotta call the landlord about the leak tomorrow.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 575.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-063",
+    "prompt": "Need to pick up the dry cleaning on Friday.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 301.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-064",
+    "prompt": "Note to self: water the plants.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 521.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-065",
+    "prompt": "Remind me about the dentist on Tuesday at 3.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 532.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-066",
+    "prompt": "Don't forget: team offsite planning doc.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 512.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-067",
+    "prompt": "Make sure I email the recruiter back.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 319.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-068",
+    "prompt": "Ping me later to submit the expense report.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 567.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-069",
+    "prompt": "Stick 'learn Rust' on the long-term list.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 407.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-070",
+    "prompt": "Throw 'fix the bike chain' in there.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 413.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-071",
+    "prompt": "Jot down that I owe Sam twenty bucks.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 580.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-072",
+    "prompt": "Can you remember that the rent is due on the first?",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 564.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-073",
+    "prompt": "Remember to buy a birthday gift for Ana.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 614.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-074",
+    "prompt": "Put the quarterly review prep on my plate.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 334.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-075",
+    "prompt": "The sink is leaking again, I need to deal with that.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 573.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-076",
+    "prompt": "Ugh, I keep forgetting to back up my laptop.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 300.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-077",
+    "prompt": "Tomorrow: dentist, groceries, and call grandma.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 555.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-078",
+    "prompt": "Buy stamps.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 530.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-079",
+    "prompt": "Okay, so I promised Priya I'd review her design doc by Thursday.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 375.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-080",
+    "prompt": "Can you add something for me?",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 524.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-081",
+    "prompt": "Add 'review my todos' to my list.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 570.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-082",
+    "prompt": "Log a todo to summarize my notes from the conference.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 410.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-083",
+    "prompt": "Remind me to check what's left on my Guild list on Friday.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 528.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-084",
+    "prompt": "Add to my list: catch up with the team.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 342.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-085",
+    "prompt": "Put down 'brief the team on the roadmap'.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 526.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-086",
+    "prompt": "Put the Guild meetup on my list.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 408.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-087",
+    "prompt": "What's on my plate? Actually, first add 'call the bank'.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 535.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-088",
+    "prompt": "Tell me what's on my list, then add 'pay the electricity bill'.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 321.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-089",
+    "prompt": "Is 'renew passport' on my list? If not, add it.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 565.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-090",
+    "prompt": "Add buy groceries... wait, no, just tell me what's on my list.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "summarizer",
+        "latency_ms": 586.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-091",
+    "prompt": "I want to start running again, add that.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 491.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-092",
+    "prompt": "New one for the expedition list: hike Mount Rainier.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 572.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-093",
+    "prompt": "Let's track a new goal: read twelve books this year.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 500.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-094",
+    "prompt": "Schedule a reminder to renew the car registration.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 509.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-095",
+    "prompt": "Could you make a note to cancel the gym membership?",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 543.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-096",
+    "prompt": "Capture this: research standing desks.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 480.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-097",
+    "prompt": "Hey Aloy, I've got a new one for you: renew the domain name.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 538.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-098",
+    "prompt": "Put that I need to update my resume on my campaign list.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 548.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-099",
+    "prompt": "Write down 'ask the doctor about the knee'.",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 735.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-100",
+    "prompt": "Can you remind me to take my vitamins every morning?",
+    "expected_result": "logger",
+    "iterations": [
+      {
+        "iteration": 5,
+        "result": "logger",
+        "latency_ms": 479.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  }
+]

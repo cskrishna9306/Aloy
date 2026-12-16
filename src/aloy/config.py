@@ -29,5 +29,13 @@ class Config:
     AWS_REGION: str = os.getenv("AWS_REGION")
     AWS_BEDROCK_MODEL_ID: str = "us.anthropic.claude-haiku-4-5-20251001-v1:0"
 
+    # Flag to route w/ Jev (OpenRouter's Decisions API) instead of Claude Haiku
+    JEV_ENABLED: bool = os.getenv("JEV_ENABLED", "false").strip().lower() in ("true", "1", "yes")
+    JEV_MODEL_ID: str = "~typesafe/jev-latest"
+
+    # Load any OpenRouter credentials here
+    OPENROUTER_DECISIONS_URL: str = os.getenv("OPENROUTER_DECISIONS_URL") or "https://openrouter.ai/api/alpha/decisions"
+    OPENROUTER_API_KEY: str = os.getenv("OPENROUTER_API_KEY")
+
 config = Config()
 

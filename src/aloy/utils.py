@@ -2,6 +2,9 @@
 import importlib.resources
 import re
 
+# Import third-party packages
+import requests
+
 # Import Langchain packages
 from langchain_aws import ChatBedrockConverse
 from langchain_core.language_models.chat_models import BaseChatModel
@@ -12,6 +15,7 @@ from markdown_it.tree import SyntaxTreeNode
 
 # Import custom modules
 from src.aloy.config import config
+from src.aloy.models import ARoute
 
 
 def get_llm(temperature: float) -> BaseChatModel:
@@ -29,6 +33,50 @@ def get_llm(temperature: float) -> BaseChatModel:
         region_name=config.AWS_REGION,
         temperature=temperature,
     )
+
+
+def jev_route(input: str) -> ARoute:
+    """
+    Classify the user's intent w/ Jev via OpenRouter's Decisions API.
+
+    Args:
+        input (str): The input from the user
+
+    Returns:
+        ARoute: The router's decision on which sub-agent to invoke next
+
+    Raises:
+        Exception: Raised when Jev can't be reached or returns an invalid decision
+    """
+    if not config.OPENROUTER_API_KEY:
+        raise Exception("Set OPENROUTER_API_KEY before enabling Jev")
+
+    body = {
+        "model": config.JEV_MODEL_ID,
+        "state": [f"User request to Aloy, a voice assistant managing their TODO lists: {input!r}"],
+        "questions": {
+            "route": {
+                "type": "choice",
+                "instructions": "Which sub-agent should handle this request? If it is ambiguous or empty, pick summarizer.",
+                "criteria": {
+                    "summarizer": "Asking for a status update, briefing, or rundown of their existing TODOs.",
+                    "logger": "Asking to add, log, record, or be reminded of a new TODO.",
+                },
+            },
+        },
+    }
+
+    # Keep the timeout well under the Lambda's 10s budget, the rest of the graph still needs to run
+    response = requests.post(
+        config.OPENROUTER_DECISIONS_URL,
+        json=body,
+        headers={"Authorization": f"Bearer {config.OPENROUTER_API_KEY}"},
+        timeout=5,
+    )
+    response.raise_for_status()
+
+    # ARoute validates that the choice is one of the known sub-agents
+    return ARoute(route=response.json()["answers"]["route"]["choice"])
 
 
 def gh_headers() -> dict[str, str]:
