@@ -84,6 +84,33 @@ Individual tasks, if you need them in isolation:
 | `task deploy` | Runs `package` + `ensure-role`, then creates or updates the `aloy` function |
 | `task allow-alexa SKILL_ID=...` | Grants the given Alexa skill permission to invoke the function |
 
+## Maintenance
+
+Rotate both API keys **once every 30 days**:
+
+| Key | Where to rotate it |
+| --- | --- |
+| `GH_PAT` | GitHub → Settings → Developer settings → Personal access tokens |
+| `OPENROUTER_API_KEY` | openrouter.ai → Settings → Keys |
+
+For each key:
+
+1. Create a new key and set its expiry to 30 days, so a missed rotation fails loudly instead of leaving a stale key around.
+2. Update it in `.env`.
+3. Push it to Lambda with `task deploy`, or edit it under **Configuration → Environment variables** in the Lambda console.
+4. Check that the new key works (both return `200` and cost nothing), then revoke the old key:
+
+```bash
+set -a; source .env; set +a
+curl -s -o /dev/null -w "%{http_code}\n" -H "Authorization: Bearer $GH_PAT" \
+  "https://api.github.com/repos/$GH_TODO_REPO_OWNER/$GH_TODO_REPO_NAME"
+curl -s -o /dev/null -w "%{http_code}\n" -H "Authorization: Bearer $OPENROUTER_API_KEY" \
+  "https://openrouter.ai/api/v1/key"
+```
+
+An expired OpenRouter key shows up as `401 Unauthorized` errors from Jev. In Lambda, the router quietly falls back to
+Claude Haiku, so check the CloudWatch logs for `Jev failed to route` if Jev seems to have stopped being used.
+
 ## Why "Aloy"?
 
 Named after the protagonist from one of my favorite PS exclusive games, **Horizon: Zero Dawn**! I loveddd the setting of this game in a post-apocalyptic universe where autonomous machines have gone haywire, and Aloy, the MC, is set out to tame this metal wilderness w/ a bow and arrow! 
