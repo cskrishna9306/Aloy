@@ -48,7 +48,7 @@ tasks:
       - task: ensure-role
       - |
         ROLE_ARN=$(aws iam get-role --role-name {{.ROLE_NAME}} --query 'Role.Arn' --output text)
-        ENV_VARS="Variables={GH_PAT=$GH_PAT,GH_TODO_REPO_OWNER=$GH_TODO_REPO_OWNER,GH_TODO_REPO_NAME=$GH_TODO_REPO_NAME}"
+        ENV_VARS="Variables={GH_PAT=$GH_PAT,GH_TODO_REPO_OWNER=$GH_TODO_REPO_OWNER,GH_TODO_REPO_NAME=$GH_TODO_REPO_NAME,JEV_ENABLED=${JEV_ENABLED:-false},OPENROUTER_DECISIONS_URL=$OPENROUTER_DECISIONS_URL,OPENROUTER_API_KEY=$OPENROUTER_API_KEY}"
         if aws lambda get-function --function-name {{.FUNCTION_NAME}} --region "$AWS_REGION" >/dev/null 2>&1; then
           aws lambda update-function-code --function-name {{.FUNCTION_NAME}} --region "$AWS_REGION" \
             --zip-file "fileb://{{.ZIP_FILE}}" >/dev/null
@@ -61,6 +61,14 @@ tasks:
             --zip-file "fileb://{{.ZIP_FILE}}" --timeout 10 --memory-size 256 \
             --environment "$ENV_VARS" >/dev/null
         fi
+
+  eval:router:
+    desc: 'Run the routing evals, then compare the latest Jev and Claude iterations (usage: task eval:router [ROUTER=jev|claude|all])'
+    aliases: [eval-router]
+    vars:
+      ROUTER: '{{.ROUTER | default "all"}}'
+    cmds:
+      - uv run python -m evals.router.main --router {{.ROUTER}}
 
   allow-alexa:
     desc: 'One-time: grant an Alexa skill permission to invoke this function (usage: task allow-alexa SKILL_ID=amzn1.ask.skill.xxx)'

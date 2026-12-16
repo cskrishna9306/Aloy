@@ -10,7 +10,7 @@ from langgraph.graph.state import CompiledStateGraph
 from src.aloy.config import config
 from src.aloy.models import AState, ALogger, ARoute, ASummary
 from src.aloy.tools import fetch_todos, update_todos
-from src.aloy.utils import get_llm, load_system_prompt
+from src.aloy.utils import get_llm, jev_route, load_system_prompt
 
 
 class Aloy:
@@ -56,16 +56,37 @@ class Aloy:
         Returns:
             dict[str, Any]: The dictionary to update in the graph's global state
         """
+        # Route w/ Jev when enabled, falling back to Claude Haiku if Jev fails
+        if config.JEV_ENABLED:
+            try:
+                result: ARoute = jev_route(state.input)
+                return {"route": result.route}
+
+            except Exception as e:
+                print(f"Error: Jev failed to route, falling back to Claude Haiku - {e}")
+
         # Call the router to classify the user's intent
-        result: ARoute = self.router_llm.invoke(
+        result: ARoute = self.route_with_haiku(state.input)
+
+        return {"route": result.route}
+
+    def route_with_haiku(self, input: str) -> ARoute:
+        """
+        Classify the user's intent w/ Claude Haiku. Shared by the router node and the routing evals.
+
+        Args:
+            input (str): The input from the user
+
+        Returns:
+            ARoute: The router's decision on which sub-agent to invoke next
+        """
+        return self.router_llm.invoke(
             [
                 SystemMessage(content=self.system_prompt),
                 SystemMessage(content=self.router_instructions),
-                HumanMessage(content=state.input),
+                HumanMessage(content=input),
             ]
         )
-
-        return {"route": result.route}
 
     def summarizer(self, state: AState) -> dict[str, Any]:
         """
