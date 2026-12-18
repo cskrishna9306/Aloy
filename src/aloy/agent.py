@@ -33,12 +33,15 @@ class Aloy:
         self.summarizer_instructions: str = load_system_prompt("Summarizer.md") or ""
         self.logger_instructions: str = load_system_prompt("Logger.md") or ""
 
-        # Initialize the LLM (reused for all sub-agents to keep it simple)
+        # Initialize the LLMs
+        # The router and logger classify/extract, so they stay at a low temperature for consistency
+        # The summarizer speaks in Aloy's voice, so it runs warmer to keep the persona from flattening out
         self.llm = get_llm(temperature=0.2)
+        self.voice_llm = get_llm(temperature=0.7)
 
         # Instantiate the router, summarizer, and logger w/ their respective output classes
         self.router_llm = self.llm.with_structured_output(ARoute)
-        self.summarizer_llm = self.llm.with_structured_output(ASummary)
+        self.summarizer_llm = self.voice_llm.with_structured_output(ASummary)
         self.logger_llm = self.llm.with_structured_output(ALogger)
 
         # Create the state graph
