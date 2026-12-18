@@ -1,3 +1,6 @@
+# Import standard packages
+from xml.sax.saxutils import escape
+
 # Import Alexa Skills Kit SDK
 from ask_sdk_core.dispatch_components import AbstractRequestHandler, AbstractExceptionHandler
 from ask_sdk_core.skill_builder import SkillBuilder
@@ -13,6 +16,20 @@ from src.aloy import Aloy
 aloy = Aloy()
 
 
+def in_aloy_voice(text: str) -> str:
+    """
+    Wraps text in SSML so Alexa speaks it w/ the Polly Joanna voice in the conversational style.
+
+    Args:
+        text (str): The plain text to speak
+
+    Returns:
+        str: The SSML to pass to the response builder (ask-sdk adds the outer <speak> tag)
+    """
+    # Escape &, < and > so LLM output can't break the SSML
+    return f'<voice name="Joanna"><amazon:domain name="conversational">{escape(text)}</amazon:domain></voice>'
+
+
 class LaunchRequestHandler(AbstractRequestHandler):
     """
     Handles "Alexa, open Aloy".
@@ -26,7 +43,7 @@ class LaunchRequestHandler(AbstractRequestHandler):
 
         return (
             handler_input.response_builder
-            .speak(summary)
+            .speak(in_aloy_voice(summary))
             .set_should_end_session(True)
             .response
         )
@@ -43,7 +60,7 @@ class CatchAllExceptionHandler(AbstractExceptionHandler):
     def handle(self, handler_input: HandlerInput, exception: Exception) -> Response:
         return (
             handler_input.response_builder
-            .speak("Something went wrong fetching your TODOs. Try again shortly.")
+            .speak(in_aloy_voice("Something went wrong fetching your TODOs. Try again shortly."))
             .set_should_end_session(True)
             .response
         )
