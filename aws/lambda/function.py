@@ -86,6 +86,40 @@ class AddTodoIntentHandler(AbstractRequestHandler):
             .response
         )
 
+class ResolveTodoIntentHandler(AbstractRequestHandler):
+    """
+    Handles "Alexa, ask Aloy to remove <todo>" by sending the TODO straight to the resolver.
+    """
+
+    def can_handle(self, handler_input: HandlerInput) -> bool:
+        return is_intent_name("ResolveTodoIntent")(handler_input)
+
+    def handle(self, handler_input: HandlerInput) -> Response:
+        todo = get_slot_value(handler_input, "todo")
+
+        # Alexa matched the intent but didn't catch the TODO itself, so ask again
+        if not todo:
+            prompt = "What should I remove? Say remove, then the TODO."
+            return (
+                handler_input.response_builder
+                .speak(joanna(prompt))
+                .ask(joanna(prompt))
+                .response
+            )
+
+        # Alexa already decided this is a TODO to remove, so skip the router
+        reply = aloy.run(input=f"Resolve this from my TODO list: {todo}", route="resolver")
+
+        # run() swallows its own errors and returns "", so hand off to the exception handler
+        if not reply:
+            raise RuntimeError(f"Aloy failed to resolve the TODO: {todo}")
+
+        return (
+            handler_input.response_builder
+            .speak(joanna(reply))
+            .set_should_end_session(True)
+            .response
+        )
 
 class CatchAllExceptionHandler(AbstractExceptionHandler):
     """
@@ -111,6 +145,7 @@ class CatchAllExceptionHandler(AbstractExceptionHandler):
 sb = SkillBuilder()
 sb.add_request_handler(SummarizeTodosHandler())
 sb.add_request_handler(AddTodoIntentHandler())
+sb.add_request_handler(ResolveTodoIntentHandler())
 sb.add_exception_handler(CatchAllExceptionHandler())
 
 handler = sb.lambda_handler()

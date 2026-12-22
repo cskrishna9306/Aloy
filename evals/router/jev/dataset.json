@@ -58,6 +58,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 988.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -114,6 +125,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 645.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 745.7,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -182,6 +204,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 358.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -238,6 +271,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 354.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 449.8,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -306,6 +350,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 402.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -362,6 +417,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 569.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 396.8,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -430,6 +496,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 496.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -486,6 +563,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 364.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 405.5,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -554,6 +642,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 400.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -610,6 +709,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 563.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 415.9,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -678,6 +788,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 407.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -734,6 +855,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 564.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 510.4,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -802,6 +934,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 401.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -858,6 +1001,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 633.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 515.6,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -926,6 +1080,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 379.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -982,6 +1147,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 537.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 397.6,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1050,6 +1226,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 444.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1106,6 +1293,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 489.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 405.3,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1174,6 +1372,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 429.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1236,6 +1445,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 400.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1248,6 +1468,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 480.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 413.0,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1272,6 +1503,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 397.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1284,6 +1526,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 431.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 347.0,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1308,6 +1561,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 428.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1320,6 +1584,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 530.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 411.3,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1344,6 +1619,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 435.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1356,6 +1642,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 537.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 343.5,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1380,6 +1677,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 466.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1392,6 +1700,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 570.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 409.7,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1416,6 +1735,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 374.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1428,6 +1758,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 504.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 437.4,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1452,6 +1793,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 512.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1464,6 +1816,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 511.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 320.2,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1488,6 +1851,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 346.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1500,6 +1874,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 557.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 351.7,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1524,6 +1909,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 392.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1536,6 +1932,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 338.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 424.0,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1560,6 +1967,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 444.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1572,6 +1990,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 389.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 421.6,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1596,6 +2025,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 353.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1608,6 +2048,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 336.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 407.5,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1632,6 +2083,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 507.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1644,6 +2106,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 712.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 408.1,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1668,6 +2141,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 315.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1680,6 +2164,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 553.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 416.1,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1704,6 +2199,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 393.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1716,6 +2222,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 325.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 328.2,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1740,6 +2257,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 396.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1752,6 +2280,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 414.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 396.3,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1776,6 +2315,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 419.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1788,6 +2338,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 475.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 398.8,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1812,6 +2373,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 417.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1824,6 +2396,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 528.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 411.5,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1848,6 +2431,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 406.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1860,6 +2454,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 327.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 457.9,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1884,6 +2489,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 332.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1896,6 +2512,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 518.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 356.8,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1920,6 +2547,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 407.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1932,6 +2570,17 @@
         "iteration": 5,
         "result": "summarizer",
         "latency_ms": 573.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 420.0,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1956,6 +2605,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 521.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -1968,6 +2628,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 310.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 397.8,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -1992,6 +2663,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 405.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2004,6 +2686,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 301.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 436.7,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2028,6 +2721,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 493.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2040,6 +2744,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 532.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 415.8,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2064,6 +2779,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 445.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2076,6 +2802,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 319.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 387.8,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2100,6 +2837,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 421.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2112,6 +2860,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 407.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 474.5,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2136,6 +2895,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 403.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2148,6 +2918,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 580.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 404.3,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2172,6 +2953,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 417.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2184,6 +2976,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 614.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 898.8,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2208,6 +3011,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 354.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2220,6 +3034,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 573.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 470.2,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2244,6 +3069,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 413.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2256,6 +3092,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 555.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 398.2,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2280,6 +3127,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 404.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2292,6 +3150,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 375.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 396.6,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2316,6 +3185,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 418.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2328,6 +3208,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 570.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 403.6,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2352,6 +3243,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 433.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2364,6 +3266,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 528.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 425.9,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2388,6 +3301,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 401.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2400,6 +3324,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 526.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 330.5,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2424,6 +3359,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 346.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2436,6 +3382,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 535.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 335.6,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2460,6 +3417,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 405.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2472,6 +3440,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 565.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 398.2,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2496,6 +3475,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 518.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2508,6 +3498,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 491.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 342.1,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2532,6 +3533,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 408.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2544,6 +3556,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 500.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 321.1,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2568,6 +3591,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 395.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2580,6 +3614,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 543.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 341.4,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2604,6 +3649,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 420.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2616,6 +3672,17 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 538.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 335.6,
         "auto_judge": null,
         "reviewer": {
           "result": null,
@@ -2640,6 +3707,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 347.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2658,6 +3736,17 @@
           "agreement": null,
           "comments": null
         }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 398.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
       }
     ]
   },
@@ -2670,6 +3759,1133 @@
         "iteration": 5,
         "result": "writer",
         "latency_ms": 479.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      },
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 452.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-101",
+    "prompt": "Cross off buy groceries.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 416.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-102",
+    "prompt": "Mark 'call mom' as done.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 511.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-103",
+    "prompt": "Check off renew my passport.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 340.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-104",
+    "prompt": "Clear 'send the invoice to the client' from my list.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 424.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-105",
+    "prompt": "I finished fixing the flaky login test, you can cross that off.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 333.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-106",
+    "prompt": "Mark the Japan flights as booked and done.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 431.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-107",
+    "prompt": "Remove 'review Priya's pull request' from my list, I did it.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 396.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-108",
+    "prompt": "Tick off the dentist appointment.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 450.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-109",
+    "prompt": "Complete the garage cleanup todo.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 479.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-110",
+    "prompt": "Strike 'water the plants' from my list.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 399.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-111",
+    "prompt": "I called mom.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 415.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-112",
+    "prompt": "Bought the stamps.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 304.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-113",
+    "prompt": "Finally got the oil changed.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 416.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-114",
+    "prompt": "Done with the dry cleaning.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 334.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-115",
+    "prompt": "Landlord's been called about the leak.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 359.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-116",
+    "prompt": "The expense report is submitted.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 427.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-117",
+    "prompt": "Sam and I are square now, I paid him back.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 504.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-118",
+    "prompt": "Got Ana's birthday gift sorted.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 328.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-119",
+    "prompt": "Laptop's backed up, finally.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 418.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-120",
+    "prompt": "The garage is finally clean!",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 441.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-121",
+    "prompt": "Emailed the recruiter back this morning.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 315.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-122",
+    "prompt": "Passport renewal: done.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 433.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-123",
+    "prompt": "That's one less thing: the bike chain is fixed.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 333.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-124",
+    "prompt": "Paid the electricity bill.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 401.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-125",
+    "prompt": "Finished my twelfth book this year!",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 327.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-126",
+    "prompt": "I ran this morning, so you can check off starting to run again.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 314.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-127",
+    "prompt": "Okay, the leak's fixed, the plumber came today.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 459.8,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-128",
+    "prompt": "Uh, the thing about the groceries, that's done.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 478.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-129",
+    "prompt": "Scratch the gym membership one, I cancelled it.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 440.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-130",
+    "prompt": "Forget about the standing desk research, I'm not doing it anymore.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 422.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-131",
+    "prompt": "Never mind the Rainier hike, it's not happening this year.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 322.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-132",
+    "prompt": "Delete the domain name todo.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 480.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-133",
+    "prompt": "Get rid of 'learn Rust'.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 338.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-134",
+    "prompt": "Knock 'update my resume' off the campaign list.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 476.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-135",
+    "prompt": "You can take the vitamins one off, I've got a routine now.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 420.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-136",
+    "prompt": "I already did that.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 403.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-137",
+    "prompt": "Cross that off.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 408.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-138",
+    "prompt": "Groceries are handled.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 417.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-139",
+    "prompt": "Nailed the quarterly review prep.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 325.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-140",
+    "prompt": "Resume's updated, cross it off Campaign.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 475.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-141",
+    "prompt": "Clear off archery class from Expedition.md",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 350.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-142",
+    "prompt": "Check the archery class off.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 451.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-143",
+    "prompt": "Cross off the AWS certification.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 418.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-144",
+    "prompt": "Cross off milk and eggs.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 412.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-145",
+    "prompt": "Mark everything on the Expedition list done.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 406.5,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-146",
+    "prompt": "Marked done: brief the team on the roadmap.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 502.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-147",
+    "prompt": "Done with the groceries, what's next?",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 422.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-148",
+    "prompt": "Cross off the invoice and read me what's left.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 414.1,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-149",
+    "prompt": "Remind me... no wait, I already called the bank, cross it off.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 498.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-150",
+    "prompt": "Add 'call the bank'... actually I just did, so cross it off instead.",
+    "expected_result": "resolver",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 324.9,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-151",
+    "prompt": "Did I cross off the dentist yet?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 344.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-152",
+    "prompt": "What have I finished this week?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 414.2,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-153",
+    "prompt": "How many things have I checked off?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 396.3,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-154",
+    "prompt": "Is the garage todo marked done?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 458.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-155",
+    "prompt": "Cross off the dentist... no wait, just read me my list.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 346.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-156",
+    "prompt": "Finish line's in sight, what's left on my Campaign list?",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "summarizer",
+        "latency_ms": 308.4,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-157",
+    "prompt": "Done.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 423.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-158",
+    "prompt": "Clear.",
+    "expected_result": "summarizer",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "resolver",
+        "latency_ms": 300.6,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-159",
+    "prompt": "Remind me to cross off the dentist after my appointment.",
+    "expected_result": "writer",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 321.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-160",
+    "prompt": "Add 'clear out the garage' to my list.",
+    "expected_result": "writer",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 442.0,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-161",
+    "prompt": "Put 'finish the quarterly report' on my list.",
+    "expected_result": "writer",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 397.7,
+        "auto_judge": null,
+        "reviewer": {
+          "result": null,
+          "agreement": null,
+          "comments": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "router-162",
+    "prompt": "Clear off archery... actually no, add 'book another archery class'.",
+    "expected_result": "writer",
+    "iterations": [
+      {
+        "iteration": 6,
+        "result": "writer",
+        "latency_ms": 352.5,
         "auto_judge": null,
         "reviewer": {
           "result": null,

@@ -61,6 +61,7 @@ def jev_route(input: str) -> ARoute:
                 "criteria": {
                     "summarizer": "Asking for a status update, briefing, or rundown of their existing TODOs.",
                     "writer": "Asking to add, log, record, or be reminded of a new TODO.",
+                    "resolver": "Asking to clear, cross-off, or resolve a TODO."
                 },
             },
         },
