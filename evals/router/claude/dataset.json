@@ -622,11 +622,11 @@
   {
     "id": "router-011",
     "prompt": "Add buy groceries to my list.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 1,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 822.8,
         "auto_judge": null,
         "reviewer": {
@@ -637,7 +637,7 @@
       },
       {
         "iteration": 2,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 805.5,
         "auto_judge": null,
         "reviewer": {
@@ -648,7 +648,7 @@
       },
       {
         "iteration": 3,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 802.2,
         "auto_judge": null,
         "reviewer": {
@@ -659,7 +659,7 @@
       },
       {
         "iteration": 4,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 946.5,
         "auto_judge": null,
         "reviewer": {
@@ -670,7 +670,7 @@
       },
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 756.1,
         "auto_judge": null,
         "reviewer": {
@@ -684,11 +684,11 @@
   {
     "id": "router-012",
     "prompt": "Remind me to call mom on Sunday.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 1,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 1041.6,
         "auto_judge": null,
         "reviewer": {
@@ -699,7 +699,7 @@
       },
       {
         "iteration": 2,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 917.6,
         "auto_judge": null,
         "reviewer": {
@@ -710,7 +710,7 @@
       },
       {
         "iteration": 3,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 799.4,
         "auto_judge": null,
         "reviewer": {
@@ -721,7 +721,7 @@
       },
       {
         "iteration": 4,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 818.4,
         "auto_judge": null,
         "reviewer": {
@@ -732,7 +732,7 @@
       },
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 773.5,
         "auto_judge": null,
         "reviewer": {
@@ -746,11 +746,11 @@
   {
     "id": "router-013",
     "prompt": "Log a todo to renew my passport before March.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 1,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 877.8,
         "auto_judge": null,
         "reviewer": {
@@ -761,7 +761,7 @@
       },
       {
         "iteration": 2,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 817.4,
         "auto_judge": null,
         "reviewer": {
@@ -772,7 +772,7 @@
       },
       {
         "iteration": 3,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 866.4,
         "auto_judge": null,
         "reviewer": {
@@ -783,7 +783,7 @@
       },
       {
         "iteration": 4,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 916.7,
         "auto_judge": null,
         "reviewer": {
@@ -794,7 +794,7 @@
       },
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 841.3,
         "auto_judge": null,
         "reviewer": {
@@ -808,11 +808,11 @@
   {
     "id": "router-014",
     "prompt": "Don't let me forget to send the invoice to the client.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 1,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 936.1,
         "auto_judge": null,
         "reviewer": {
@@ -823,7 +823,7 @@
       },
       {
         "iteration": 2,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 795.5,
         "auto_judge": null,
         "reviewer": {
@@ -834,7 +834,7 @@
       },
       {
         "iteration": 3,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 790.2,
         "auto_judge": null,
         "reviewer": {
@@ -845,7 +845,7 @@
       },
       {
         "iteration": 4,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 743.1,
         "auto_judge": null,
         "reviewer": {
@@ -856,7 +856,7 @@
       },
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 732.2,
         "auto_judge": null,
         "reviewer": {
@@ -870,11 +870,11 @@
   {
     "id": "router-015",
     "prompt": "I need to fix the flaky login test, put that down.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 1,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 920.5,
         "auto_judge": null,
         "reviewer": {
@@ -885,7 +885,7 @@
       },
       {
         "iteration": 2,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 799.2,
         "auto_judge": null,
         "reviewer": {
@@ -896,7 +896,7 @@
       },
       {
         "iteration": 3,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 754.9,
         "auto_judge": null,
         "reviewer": {
@@ -907,7 +907,7 @@
       },
       {
         "iteration": 4,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 892.0,
         "auto_judge": null,
         "reviewer": {
@@ -918,7 +918,7 @@
       },
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 725.5,
         "auto_judge": null,
         "reviewer": {
@@ -932,11 +932,11 @@
   {
     "id": "router-016",
     "prompt": "New task: book flights for the Japan trip.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 1,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 812.2,
         "auto_judge": null,
         "reviewer": {
@@ -947,7 +947,7 @@
       },
       {
         "iteration": 2,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 830.8,
         "auto_judge": null,
         "reviewer": {
@@ -958,7 +958,7 @@
       },
       {
         "iteration": 3,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 842.8,
         "auto_judge": null,
         "reviewer": {
@@ -969,7 +969,7 @@
       },
       {
         "iteration": 4,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 816.4,
         "auto_judge": null,
         "reviewer": {
@@ -980,7 +980,7 @@
       },
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 868.7,
         "auto_judge": null,
         "reviewer": {
@@ -994,11 +994,11 @@
   {
     "id": "router-017",
     "prompt": "Can you note that I should review Priya's pull request tomorrow?",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 1,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 821.3,
         "auto_judge": null,
         "reviewer": {
@@ -1009,7 +1009,7 @@
       },
       {
         "iteration": 2,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 813.9,
         "auto_judge": null,
         "reviewer": {
@@ -1020,7 +1020,7 @@
       },
       {
         "iteration": 3,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 824.8,
         "auto_judge": null,
         "reviewer": {
@@ -1031,7 +1031,7 @@
       },
       {
         "iteration": 4,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 1226.2,
         "auto_judge": null,
         "reviewer": {
@@ -1042,7 +1042,7 @@
       },
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 923.4,
         "auto_judge": null,
         "reviewer": {
@@ -1056,11 +1056,11 @@
   {
     "id": "router-018",
     "prompt": "Put 'read chapter 4 of the systems design book' on my reading list.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 1,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 812.0,
         "auto_judge": null,
         "reviewer": {
@@ -1071,7 +1071,7 @@
       },
       {
         "iteration": 2,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 816.5,
         "auto_judge": null,
         "reviewer": {
@@ -1082,7 +1082,7 @@
       },
       {
         "iteration": 3,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 773.9,
         "auto_judge": null,
         "reviewer": {
@@ -1093,7 +1093,7 @@
       },
       {
         "iteration": 4,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 717.6,
         "auto_judge": null,
         "reviewer": {
@@ -1104,7 +1104,7 @@
       },
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 821.8,
         "auto_judge": null,
         "reviewer": {
@@ -1118,11 +1118,11 @@
   {
     "id": "router-019",
     "prompt": "Remind me to ask you what's on my plate tomorrow morning.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 1,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 807.8,
         "auto_judge": null,
         "reviewer": {
@@ -1133,7 +1133,7 @@
       },
       {
         "iteration": 2,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 849.8,
         "auto_judge": null,
         "reviewer": {
@@ -1144,7 +1144,7 @@
       },
       {
         "iteration": 3,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 754.6,
         "auto_judge": null,
         "reviewer": {
@@ -1155,7 +1155,7 @@
       },
       {
         "iteration": 4,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 720.0,
         "auto_judge": null,
         "reviewer": {
@@ -1166,7 +1166,7 @@
       },
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 807.7,
         "auto_judge": null,
         "reviewer": {
@@ -1180,11 +1180,11 @@
   {
     "id": "router-020",
     "prompt": "Add a todo to clean the garage, then tell me what else I have going on.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 1,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 786.1,
         "auto_judge": null,
         "reviewer": {
@@ -1195,7 +1195,7 @@
       },
       {
         "iteration": 2,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 793.2,
         "auto_judge": null,
         "reviewer": {
@@ -1206,7 +1206,7 @@
       },
       {
         "iteration": 3,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 894.7,
         "auto_judge": null,
         "reviewer": {
@@ -1217,7 +1217,7 @@
       },
       {
         "iteration": 4,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 714.9,
         "auto_judge": null,
         "reviewer": {
@@ -1228,7 +1228,7 @@
       },
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 814.0,
         "auto_judge": null,
         "reviewer": {
@@ -1552,7 +1552,7 @@
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 810.4,
         "auto_judge": null,
         "reviewer": {
@@ -1624,7 +1624,7 @@
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 827.0,
         "auto_judge": null,
         "reviewer": {
@@ -1962,11 +1962,11 @@
   {
     "id": "router-061",
     "prompt": "I should really get the car's oil changed this week.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 704.4,
         "auto_judge": null,
         "reviewer": {
@@ -1980,11 +1980,11 @@
   {
     "id": "router-062",
     "prompt": "Gotta call the landlord about the leak tomorrow.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 718.5,
         "auto_judge": null,
         "reviewer": {
@@ -1998,11 +1998,11 @@
   {
     "id": "router-063",
     "prompt": "Need to pick up the dry cleaning on Friday.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 707.8,
         "auto_judge": null,
         "reviewer": {
@@ -2016,11 +2016,11 @@
   {
     "id": "router-064",
     "prompt": "Note to self: water the plants.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 842.4,
         "auto_judge": null,
         "reviewer": {
@@ -2034,11 +2034,11 @@
   {
     "id": "router-065",
     "prompt": "Remind me about the dentist on Tuesday at 3.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 698.3,
         "auto_judge": null,
         "reviewer": {
@@ -2052,11 +2052,11 @@
   {
     "id": "router-066",
     "prompt": "Don't forget: team offsite planning doc.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 798.0,
         "auto_judge": null,
         "reviewer": {
@@ -2070,11 +2070,11 @@
   {
     "id": "router-067",
     "prompt": "Make sure I email the recruiter back.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 868.9,
         "auto_judge": null,
         "reviewer": {
@@ -2088,11 +2088,11 @@
   {
     "id": "router-068",
     "prompt": "Ping me later to submit the expense report.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 797.7,
         "auto_judge": null,
         "reviewer": {
@@ -2106,11 +2106,11 @@
   {
     "id": "router-069",
     "prompt": "Stick 'learn Rust' on the long-term list.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 697.8,
         "auto_judge": null,
         "reviewer": {
@@ -2124,11 +2124,11 @@
   {
     "id": "router-070",
     "prompt": "Throw 'fix the bike chain' in there.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 661.5,
         "auto_judge": null,
         "reviewer": {
@@ -2142,11 +2142,11 @@
   {
     "id": "router-071",
     "prompt": "Jot down that I owe Sam twenty bucks.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 859.0,
         "auto_judge": null,
         "reviewer": {
@@ -2160,11 +2160,11 @@
   {
     "id": "router-072",
     "prompt": "Can you remember that the rent is due on the first?",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 865.4,
         "auto_judge": null,
         "reviewer": {
@@ -2178,11 +2178,11 @@
   {
     "id": "router-073",
     "prompt": "Remember to buy a birthday gift for Ana.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 754.7,
         "auto_judge": null,
         "reviewer": {
@@ -2196,11 +2196,11 @@
   {
     "id": "router-074",
     "prompt": "Put the quarterly review prep on my plate.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 729.2,
         "auto_judge": null,
         "reviewer": {
@@ -2214,11 +2214,11 @@
   {
     "id": "router-075",
     "prompt": "The sink is leaking again, I need to deal with that.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 765.5,
         "auto_judge": null,
         "reviewer": {
@@ -2232,11 +2232,11 @@
   {
     "id": "router-076",
     "prompt": "Ugh, I keep forgetting to back up my laptop.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 734.6,
         "auto_judge": null,
         "reviewer": {
@@ -2250,11 +2250,11 @@
   {
     "id": "router-077",
     "prompt": "Tomorrow: dentist, groceries, and call grandma.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 808.7,
         "auto_judge": null,
         "reviewer": {
@@ -2268,11 +2268,11 @@
   {
     "id": "router-078",
     "prompt": "Buy stamps.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 799.1,
         "auto_judge": null,
         "reviewer": {
@@ -2286,11 +2286,11 @@
   {
     "id": "router-079",
     "prompt": "Okay, so I promised Priya I'd review her design doc by Thursday.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 709.5,
         "auto_judge": null,
         "reviewer": {
@@ -2304,11 +2304,11 @@
   {
     "id": "router-080",
     "prompt": "Can you add something for me?",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 907.3,
         "auto_judge": null,
         "reviewer": {
@@ -2322,11 +2322,11 @@
   {
     "id": "router-081",
     "prompt": "Add 'review my todos' to my list.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 818.5,
         "auto_judge": null,
         "reviewer": {
@@ -2340,11 +2340,11 @@
   {
     "id": "router-082",
     "prompt": "Log a todo to summarize my notes from the conference.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 727.1,
         "auto_judge": null,
         "reviewer": {
@@ -2358,11 +2358,11 @@
   {
     "id": "router-083",
     "prompt": "Remind me to check what's left on my Guild list on Friday.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 725.9,
         "auto_judge": null,
         "reviewer": {
@@ -2376,11 +2376,11 @@
   {
     "id": "router-084",
     "prompt": "Add to my list: catch up with the team.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 791.7,
         "auto_judge": null,
         "reviewer": {
@@ -2394,11 +2394,11 @@
   {
     "id": "router-085",
     "prompt": "Put down 'brief the team on the roadmap'.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 745.3,
         "auto_judge": null,
         "reviewer": {
@@ -2412,11 +2412,11 @@
   {
     "id": "router-086",
     "prompt": "Put the Guild meetup on my list.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 679.7,
         "auto_judge": null,
         "reviewer": {
@@ -2430,11 +2430,11 @@
   {
     "id": "router-087",
     "prompt": "What's on my plate? Actually, first add 'call the bank'.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 789.4,
         "auto_judge": null,
         "reviewer": {
@@ -2448,7 +2448,7 @@
   {
     "id": "router-088",
     "prompt": "Tell me what's on my list, then add 'pay the electricity bill'.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
@@ -2466,7 +2466,7 @@
   {
     "id": "router-089",
     "prompt": "Is 'renew passport' on my list? If not, add it.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
@@ -2502,11 +2502,11 @@
   {
     "id": "router-091",
     "prompt": "I want to start running again, add that.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 791.9,
         "auto_judge": null,
         "reviewer": {
@@ -2520,11 +2520,11 @@
   {
     "id": "router-092",
     "prompt": "New one for the expedition list: hike Mount Rainier.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 704.0,
         "auto_judge": null,
         "reviewer": {
@@ -2538,11 +2538,11 @@
   {
     "id": "router-093",
     "prompt": "Let's track a new goal: read twelve books this year.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 802.8,
         "auto_judge": null,
         "reviewer": {
@@ -2556,11 +2556,11 @@
   {
     "id": "router-094",
     "prompt": "Schedule a reminder to renew the car registration.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 666.5,
         "auto_judge": null,
         "reviewer": {
@@ -2574,11 +2574,11 @@
   {
     "id": "router-095",
     "prompt": "Could you make a note to cancel the gym membership?",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 823.3,
         "auto_judge": null,
         "reviewer": {
@@ -2592,11 +2592,11 @@
   {
     "id": "router-096",
     "prompt": "Capture this: research standing desks.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 766.6,
         "auto_judge": null,
         "reviewer": {
@@ -2610,11 +2610,11 @@
   {
     "id": "router-097",
     "prompt": "Hey Aloy, I've got a new one for you: renew the domain name.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 686.0,
         "auto_judge": null,
         "reviewer": {
@@ -2628,11 +2628,11 @@
   {
     "id": "router-098",
     "prompt": "Put that I need to update my resume on my campaign list.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 789.8,
         "auto_judge": null,
         "reviewer": {
@@ -2646,11 +2646,11 @@
   {
     "id": "router-099",
     "prompt": "Write down 'ask the doctor about the knee'.",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 677.1,
         "auto_judge": null,
         "reviewer": {
@@ -2664,11 +2664,11 @@
   {
     "id": "router-100",
     "prompt": "Can you remind me to take my vitamins every morning?",
-    "expected_result": "logger",
+    "expected_result": "writer",
     "iterations": [
       {
         "iteration": 5,
-        "result": "logger",
+        "result": "writer",
         "latency_ms": 788.4,
         "auto_judge": null,
         "reviewer": {

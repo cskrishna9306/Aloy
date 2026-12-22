@@ -60,7 +60,7 @@ def jev_route(input: str) -> ARoute:
                 "instructions": "Which sub-agent should handle this request? If it is ambiguous or empty, pick summarizer.",
                 "criteria": {
                     "summarizer": "Asking for a status update, briefing, or rundown of their existing TODOs.",
-                    "logger": "Asking to add, log, record, or be reminded of a new TODO.",
+                    "writer": "Asking to add, log, record, or be reminded of a new TODO.",
                 },
             },
         },

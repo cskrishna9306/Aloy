@@ -9,4 +9,4 @@ class ARoute(BaseModel):
     """
     Models the router's structured decision on which sub-agent to invoke next.
     """
-    route: Literal["summarizer", "logger"] = Field(description="Which sub-agent to invoke next")
+    route: Literal["summarizer", "writer"] = Field(description="Which sub-agent to invoke next")

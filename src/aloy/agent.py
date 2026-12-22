@@ -1,5 +1,5 @@
 # Import standard packages
-from typing import Any
+from typing import Any, Literal
 
 # Import Langchain packages
 from langchain_core.messages import HumanMessage, SystemMessage
@@ -8,7 +8,7 @@ from langgraph.graph.state import CompiledStateGraph
 
 # Import custom modules
 from src.aloy.config import config
-from src.aloy.models import AState, ALogger, ARoute, ASummary
+from src.aloy.models import AState, AWriter, ARoute, ASummary
 from src.aloy.tools import fetch_todos, update_todos
 from src.aloy.utils import get_llm, jev_route, load_system_prompt
 
@@ -23,26 +23,26 @@ class Aloy:
         Initialize Aloy.
         """
 
-        # Aloy follows a router -> {summarizer, logger} design
+        # Aloy follows a router -> {summarizer, writer} design
         # The router decides whether the user wants a TODO briefing or wants to log a new TODO
-        # The logger also determines which TODO category the new TODO belongs to
+        # The writer also determines which TODO category the new TODO belongs to
 
         # Load all the relevant system prompts for the sub-agents
         self.system_prompt: str = load_system_prompt("PERSONA.md") or ""
         self.router_instructions: str = load_system_prompt("Router.md") or ""
         self.summarizer_instructions: str = load_system_prompt("Summarizer.md") or ""
-        self.logger_instructions: str = load_system_prompt("Logger.md") or ""
+        self.writer_instructions: str = load_system_prompt("Writer.md") or ""
 
         # Initialize the LLMs
-        # The router and logger classify/extract, so they stay at a low temperature for consistency
+        # The router and writer classify/extract, so they stay at a low temperature for consistency
         # The summarizer speaks in Aloy's voice, so it runs warmer to keep the persona from flattening out
         self.low_temp_llm = get_llm(temperature=0.2)
         self.high_temp_llm = get_llm(temperature=0.7)
 
-        # Instantiate the router, summarizer, and logger w/ their respective output classes
+        # Instantiate the router, summarizer, and writer w/ their respective output classes
         self.router_llm = self.low_temp_llm.with_structured_output(ARoute)
         self.summarizer_llm = self.high_temp_llm.with_structured_output(ASummary)
-        self.logger_llm = self.low_temp_llm.with_structured_output(ALogger)
+        self.writer_llm = self.low_temp_llm.with_structured_output(AWriter)
 
         # Create the state graph
         self._workflow = self.create_workflow()
@@ -51,7 +51,7 @@ class Aloy:
 
     def router(self, state: AState) -> dict[str, Any]:
         """
-        Router node responsible for determining if we need to invoke the summarizer or the logger sub-agents.
+        Router node responsible for determining if we need to invoke the summarizer or the writer sub-agents.
 
         Args:
             state (AState): The input state
@@ -116,9 +116,9 @@ class Aloy:
 
         return {"response": result.response}
 
-    def logger(self, state: AState) -> dict[str, Any]:
+    def writer(self, state: AState) -> dict[str, Any]:
         """
-        Logger node responsible for rephrasing and updating the TODOs in the GH repo.
+        Writer node responsible for rephrasing and updating the TODOs in the GH repo.
 
         Args:
             state (AState): The input state
@@ -126,11 +126,11 @@ class Aloy:
         Returns:
             dict[str, Any]: The dictionary to update in the graph's global state
         """
-        # Call the logger to rephrase the TODO and pick its target category
-        extraction: ALogger = self.logger_llm.invoke(
+        # Call the writer to rephrase the TODO and pick its target category
+        extraction: AWriter = self.writer_llm.invoke(
             [
                 SystemMessage(content=self.system_prompt),
-                SystemMessage(content=self.logger_instructions),
+                SystemMessage(content=self.writer_instructions),
                 HumanMessage(content=state.input),
             ]
         )
@@ -142,25 +142,34 @@ class Aloy:
 
     def create_workflow(self) -> CompiledStateGraph:
         """
-        Routine responsible for creating the LangGraph state graph w/ the router, summarizer, and logger sub-agents.
+        Routine responsible for creating the LangGraph state graph w/ the router, summarizer, and writer sub-agents.
 
         Architecture:
-        - Aloy follows a router -> {summarizer, logger} design
+        - Aloy follows a router -> {summarizer, writer} design
         - The router decides whether the user wants a TODO briefing or wants to log a new TODO
         - The summarizer fetches and reads back a spoken summary of the outstanding TODOs
-        - The logger rephrases the new TODO, picks its category, and pushes it to GH
+        - The writer rephrases the new TODO, picks its category, and pushes it to GH
         """
         # Initialize the graph (no nodes yet)
         graph = StateGraph(AState)
 
-        # Add the router, summarizer, and logger nodes
+        # Add the router, summarizer, and writer nodes
         graph.add_node("router", self.router)
         graph.add_node("summarizer", self.summarizer)
-        graph.add_node("logger", self.logger)
+        graph.add_node("writer", self.writer)
 
         # Define the flow
         # First, the entry point
-        graph.add_edge(START, "router")
+        # A caller that already knows the route (e.g. an Alexa intent) skips the router entirely
+        graph.add_conditional_edges(
+            START,
+            lambda state: state.route or "router",
+            {
+                "router": "router",
+                "summarizer": "summarizer",
+                "writer": "writer",
+            },
+        )
 
         # Next, the conditional edges based on the router's decision
         graph.add_conditional_edges(
@@ -168,32 +177,37 @@ class Aloy:
             lambda state: state.route,
             {
                 "summarizer": "summarizer",
-                "logger": "logger",
+                "writer": "writer",
             },
         )
 
-        # Both the summarizer and logger are terminal for now
+        # Both the summarizer and writer are terminal for now
         graph.add_edge("summarizer", END)
-        graph.add_edge("logger", END)
+        graph.add_edge("writer", END)
 
         # Finally, compile the graph itself
         workflow = graph.compile()
 
         return workflow
 
-    def run(self, input: str = "Give me a summary of my current TODOs.") -> str:
+    def run(
+        self,
+        input: str = "Give me a summary of my current TODOs.",
+        route: Literal["summarizer", "writer"] | None = None,
+    ) -> str:
         """
         Runs the entire Aloy architecture.
 
         Args:
             input (str): The provided input that drives the sub-agent flow
+            route (Literal["summarizer", "writer"] | None): Sub-agent to run directly, skipping the router. None routes w/ the router.
 
         Returns:
             str: The final response string generated by Aloy
         """
         try:
             # Execute the workflow
-            result = self._workflow.invoke({"input": input})
+            result = self._workflow.invoke({"input": input, "route": route})
 
             # Validate the presence of a final response
             response = result.get("response")

@@ -46,7 +46,7 @@ uv run python -m src.aloy.main
 
 ### Routing w/ Jev
 
-By default the router node uses Claude Haiku (via Bedrock) to decide between the summarizer and logger.
+By default the router node uses Claude Haiku (via Bedrock) to decide between the summarizer and writer.
 Set `JEV_ENABLED=true` (along w/ `OPENROUTER_API_KEY`) to route w/ [Jev](https://openrouter.ai) over
 OpenRouter's Decisions API instead. If a Jev call fails, the router falls back to Claude Haiku.
 
