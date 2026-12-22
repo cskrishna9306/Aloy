@@ -8,8 +8,8 @@ from langgraph.graph.state import CompiledStateGraph
 
 # Import custom modules
 from src.aloy.config import config
-from src.aloy.models import AState, AWriter, ARoute, ASummary
-from src.aloy.tools import fetch_todos, update_todos
+from src.aloy.models import AState, AWriter, ARoute, ASummary, AResolver
+from src.aloy.tools import fetch_todos, update_todos, resolve_todos
 from src.aloy.utils import get_llm, jev_route, load_system_prompt
 
 
@@ -32,6 +32,7 @@ class Aloy:
         self.router_instructions: str = load_system_prompt("Router.md") or ""
         self.summarizer_instructions: str = load_system_prompt("Summarizer.md") or ""
         self.writer_instructions: str = load_system_prompt("Writer.md") or ""
+        self.resolver_instructions: str = load_system_prompt("Resolver.md") or ""
 
         # Initialize the LLMs
         # The router and writer classify/extract, so they stay at a low temperature for consistency
@@ -43,6 +44,7 @@ class Aloy:
         self.router_llm = self.low_temp_llm.with_structured_output(ARoute)
         self.summarizer_llm = self.high_temp_llm.with_structured_output(ASummary)
         self.writer_llm = self.low_temp_llm.with_structured_output(AWriter)
+        self.resolver_llm = self.low_temp_llm.with_structured_output(AResolver)
 
         # Create the state graph
         self._workflow = self.create_workflow()
@@ -139,6 +141,47 @@ class Aloy:
         update_todos(todo=extraction.todo, todo_category=extraction.category)
 
         return {"response": f"Got it. I've added \"{extraction.todo}\" to your {extraction.category} list."}
+    
+    def resolver(self, state: AState) -> dict[str, Any]:
+        """
+        Resolver node responsible for crossing off a finished TODO in the GH repo.
+
+        Args:
+            state (AState): The input state
+
+        Returns:
+            dict[str, Any]: The dictionary to update in the graph's global state
+        """
+        try:
+            # Only open TODOs can be crossed off, so the trimmed view is exactly what the resolver should pick from
+            todos = fetch_todos(config.GH_TODO_REPO_PATHS)
+            todos_blob = "\n\n".join(f"### {path}\n{content}" for path, content in todos.items())
+
+            # Call the resolver to pick the open TODO the user means and the file it lives in
+            extraction: AResolver = self.resolver_llm.invoke(
+                [
+                    SystemMessage(content=self.system_prompt),
+                    SystemMessage(content=self.resolver_instructions),
+                    SystemMessage(content=todos_blob),
+                    HumanMessage(content=state.input),
+                ]
+            )
+
+            # The model found no single clear match (nothing fits, or several fit equally), so don't touch any file
+            # Unlike the writer, there isn't always a valid category: the TODO has to already exist somewhere
+            if extraction.category == "none" or not extraction.todo:
+                return {"response": f"I couldn't find a single TODO matching \"{extraction.todo or state.input}\" on your lists."}
+
+            # Cross off that one line in code and push it to GH as a PR
+            resolve_todos(todo=extraction.todo, todo_category=extraction.category)
+
+            return {"response": f"Got it. I've crossed off \"{extraction.todo}\" on your {extraction.category} list."}
+
+        except Exception as e:
+            # Catch any exceptions
+            print(f"Error: Ran into an error while resolving the TODO - {e}")
+
+        return {}
 
     def create_workflow(self) -> CompiledStateGraph:
         """
@@ -149,6 +192,7 @@ class Aloy:
         - The router decides whether the user wants a TODO briefing or wants to log a new TODO
         - The summarizer fetches and reads back a spoken summary of the outstanding TODOs
         - The writer rephrases the new TODO, picks its category, and pushes it to GH
+        - The resolver picks the open TODO the user means, crosses it off, and pushes it to GH
         """
         # Initialize the graph (no nodes yet)
         graph = StateGraph(AState)
@@ -157,6 +201,7 @@ class Aloy:
         graph.add_node("router", self.router)
         graph.add_node("summarizer", self.summarizer)
         graph.add_node("writer", self.writer)
+        graph.add_node("resolver", self.resolver)
 
         # Define the flow
         # First, the entry point
@@ -165,9 +210,10 @@ class Aloy:
             START,
             lambda state: state.route or "router",
             {
-                "router": "router",
+                "router"    : "router",
                 "summarizer": "summarizer",
-                "writer": "writer",
+                "writer"    : "writer",
+                "resolver"  : "resolver",
             },
         )
 
@@ -177,13 +223,15 @@ class Aloy:
             lambda state: state.route,
             {
                 "summarizer": "summarizer",
-                "writer": "writer",
+                "writer"    : "writer",
+                "resolver"  : "resolver",
             },
         )
 
-        # Both the summarizer and writer are terminal for now
+        # All of summarizer, writer, and resolver are terminal for now
         graph.add_edge("summarizer", END)
         graph.add_edge("writer", END)
+        graph.add_edge("resolver", END)
 
         # Finally, compile the graph itself
         workflow = graph.compile()
@@ -193,14 +241,14 @@ class Aloy:
     def run(
         self,
         input: str = "Give me a summary of my current TODOs.",
-        route: Literal["summarizer", "writer"] | None = None,
+        route: Literal["summarizer", "writer", "resolver"] | None = None,
     ) -> str:
         """
         Runs the entire Aloy architecture.
 
         Args:
             input (str): The provided input that drives the sub-agent flow
-            route (Literal["summarizer", "writer"] | None): Sub-agent to run directly, skipping the router. None routes w/ the router.
+            route (Literal["summarizer", "writer", "resolver"] | None): Sub-agent to run directly, skipping the router. None routes w/ the router.
 
         Returns:
             str: The final response string generated by Aloy

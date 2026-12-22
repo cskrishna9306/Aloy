@@ -12,7 +12,7 @@ class AState(BaseModel):
     input: str = Field(description="The input from the user")
 
     # Field to be populated by the router
-    route: Literal["summarizer", "writer"] | None = Field(description="Which sub-agent to invoke next", default=None)
+    route: Literal["summarizer", "writer", "resolver"] | None = Field(description="Which sub-agent to invoke next", default=None)
 
-    # Field to be populated by the summarizer or writer
+    # Field to be populated by the summarizer, writer, or resolver
     response: str | None = Field(description="The final structured response to speak back to the user", default=None)
